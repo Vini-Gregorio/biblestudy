@@ -18,8 +18,6 @@ Conteúdos: estudos bíblicos, páginas explicativas, slides e recursos para ens
 5. Commit e PR: `git add . && git commit -m "feat: adicionar estudo sobre XYZ" && git push origin feat/novo-estudo-nome`
 6. Abra um Pull Request explicando o que foi adicionado.
 
-## Licença
-Este projeto é disponibilizado sob a licença **Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)** — sinta-se livre para usar e adaptar, desde que atribua e compartilhe nas mesmas condições. (Se preferir outra licença, veja a pasta `LICENSE`.)
 
 ## Contato
 Para dúvidas, mande uma issue ou contate: seu-email@exemplo.com
